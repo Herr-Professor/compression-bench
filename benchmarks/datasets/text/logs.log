@@ -1,0 +1,5 @@
+2026-01-01T00:00:01Z INFO  api request_id=abc1 path=/health status=200 latency_ms=2
+2026-01-01T00:00:02Z INFO  api request_id=abc2 path=/health status=200 latency_ms=2
+2026-01-01T00:00:03Z WARN  api request_id=abc3 path=/query status=429 latency_ms=8
+2026-01-01T00:00:04Z INFO  api request_id=abc4 path=/query status=200 latency_ms=4
+2026-01-01T00:00:05Z INFO  api request_id=abc5 path=/health status=200 latency_ms=2

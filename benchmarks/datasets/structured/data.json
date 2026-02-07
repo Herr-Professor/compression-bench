@@ -1,0 +1,9 @@
+{
+  "service": "compression-bench",
+  "version": "1.0.0",
+  "records": [
+    {"id": 1, "name": "alpha", "active": true, "score": 91.2},
+    {"id": 2, "name": "beta", "active": false, "score": 72.5},
+    {"id": 3, "name": "gamma", "active": true, "score": 88.9}
+  ]
+}

@@ -1,0 +1,45 @@
+# Build
+build/
+cmake-build-*/
+CMakeUserPresets.json
+
+# Compiled binaries (stale root-level artifacts)
+compressor
+test_correctness
+test_edge_cases
+test_huffman
+test_lz77
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Benchmark generated reports (reproducible via CLI)
+benchmarks/results/*.html
+benchmarks/results/*.csv
+benchmarks/results/*.txt
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.orig
+.cache/
+compile_commands.json
+
+# macOS
+.DS_Store
+._*
+
+# PGO profile data
+*.profraw
+*.profdata
+*.gcda
+*.gcno
+
+# Claude Code
+.claude/
